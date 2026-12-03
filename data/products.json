@@ -1,14 +1,14 @@
 [
-  {
-    "id": "rea-mais-educacao",
-    "title": "REA: Mais Educação",
+   {
+    "id": "rea-mapeamento-competencias",
+    "title": "REA: Mapeamento de Competências",
     "type": "REA",
-    "summary": "Conjunto de materiais educativos abertos para planejamento de aulas com foco em alfabetização digital e aprendizagem ativa.",
-    "description": "Materiais pedagógicos em formatos digitais reutilizáveis, com foco na formação de professores e em projetos interdisciplinares.",
-    "tags": ["BNCC", "Educação Básica", "Planejamento"],
+    "summary": "Ferramenta de alinhamento de competências com BNCC e BNCC Computação.",
+    "description": "Modelo para organização curricular com critérios de desempenho, habilidades e indicadores de aprendizagem.",
+    "tags": ["BNCC", "Avaliação", "Currículo"],
     "category": "Recursos Educacionais Abertos",
-    "slug": "rea-mais-educacao",
-    "link": "#/recursos/rea-mais-educacao"
+    "slug": "rea-mapeamento-competencias",
+    "link": "#/recursos/rea-mapeamento-competencias"
   },
   {
     "id": "oad-robotica",
@@ -22,10 +22,21 @@
     "link": "#/recursos/oad-robotica"
   },
   {
+    "id": "red-arquiteto-da-cultura-digital",
+    "title": "RED: Arquiteto da Cultura Digital",
+    "type": "RED",
+    "summary": "Trilha gamificada de capacitação docente em HTML estático — Saberes Digitais Docentes, BNCC da Computação, Metodologias Ativas e uso ético da IAG, com Cornell Notes, videoteca e atividades H5P.",
+    "description": "Recursos digitais estruturados para a formação contínua de professores, coordenadores e gestores escolares.",
+    "tags": ["Capacitação Tecnológica", "Capacitação Pedagógica", "Metodologias Ativas"],
+    "category": "Recursos Educacionais Digitais",
+    "slug": "red-arquiteto-da-cultura-digital",
+    "link": "http://trilha.descomplicandoadocencia.com.br/"
+  },
+  {
     "id": "red-formacao-docente",
     "title": "RED: Formação Docente",
     "type": "RED",
-    "summary": "Módulos de capacitação para professores e equipes pedagógicas com foco em metodologias ativas e uso de tecnologias.",
+    "summary": "Módulos de capacitação para professores e equipes pedagógicas com foco em metodologias ativas e uso de tecnologias Educacionais.",
     "description": "Recursos digitais estruturados para a formação contínua de professores, coordenadores e gestores escolares.",
     "tags": ["Capacitação", "Educação", "Metodologias Ativas"],
     "category": "Recursos Educacionais Digitais",
@@ -33,14 +44,14 @@
     "link": "#/recursos/red-formacao-docente"
   },
   {
-    "id": "rea-mapeamento-competencias",
-    "title": "REA: Mapeamento de Competências",
+    "id": "rea-mais-educacao",
+    "title": "REA: Mais Educação",
     "type": "REA",
-    "summary": "Ferramenta de alinhamento de competências com BNCC e BNCC Computação.",
-    "description": "Modelo para organização curricular com critérios de desempenho, habilidades e indicadores de aprendizagem.",
-    "tags": ["BNCC", "Avaliação", "Currículo"],
+    "summary": "Conjunto de materiais educativos abertos para planejamento de aulas com foco em alfabetização digital e aprendizagem ativa.",
+    "description": "Materiais pedagógicos em formatos digitais reutilizáveis, com foco na formação de professores e em projetos interdisciplinares.",
+    "tags": ["BNCC", "Educação Básica", "Planejamento"],
     "category": "Recursos Educacionais Abertos",
-    "slug": "rea-mapeamento-competencias",
-    "link": "#/recursos/rea-mapeamento-competencias"
+    "slug": "rea-mais-educacao",
+    "link": "#/recursos/rea-mais-educacao"
   }
 ]
